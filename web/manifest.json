@@ -1,0 +1,11 @@
+{
+  "name": "RedMart",
+  "short_name": "RedMart",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#F8F9FA",
+  "theme_color": "#D32F2F",
+  "description": "RedMart - E-Commerce Single Screen Flutter App",
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false
+}
